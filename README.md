@@ -96,9 +96,18 @@ Specialized-Coffee-Roastery-and-Cafe-Management-System/
 | v2.0 | Earlier version of the coffee cafe management application. |
 | v3.0 | Improved interface, live billing, customer loyalty tracking, invoice preview, searchable invoice history, and CSV-based persistence. |
 
-## 👨‍💻 Author
+## 👨‍💻 Maintainer
 
-**Asadullah**
+**Sabah Azman**
+
+- **GitHub:** [@sabazmnah-web](https://github.com/sabazmnah-web)
+- **Role:** Repository maintainer and developer of the v3.0 updates.
+
+## 🔗 Original Repository
+
+This project was forked from [Asadullah's Specialized Coffee Roastery and Cafe Management System](https://github.com/asadullah-001/Specialized-Coffee-Roastery-and-Cafe-Management-System).
+
+The original project was developed by **Asadullah**. Subsequent modifications and improvements are maintained separately in this fork.
 
 ---
 

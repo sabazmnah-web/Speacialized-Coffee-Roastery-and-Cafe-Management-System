@@ -105,6 +105,6 @@ Specialized-Coffee-Roastery-and-Cafe-Management-System/
 
 ## 🔗 Original Repository
 
-This project was forked from [Asadullah's Specialized Coffee Roastery and Cafe Management System]((https://github.com/asadullah-001/Speacialized-Coffee-Roastery-and-Cafe-Management-System))
+This project was forked from [Asadullah's Specialized Coffee Roastery and Cafe Management System](https://github.com/asadullah-001/Speacialized-Coffee-Roastery-and-Cafe-Management-System)
 
 The original project was developed by **Asadullah**. Subsequent modifications and improvements are maintained separately in this fork.
